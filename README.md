@@ -34,9 +34,7 @@ Built production educational AI chatbots inside the Exitus platform (12 modules)
 
 **Software Development Intern** · Colégio Christus · Apr 2022 – Sep 2023 (hired as Full-Stack Developer I in Oct 2023)
 
-**Freelance web developer** · Sandie · Jan 2024 – Dec 2024 (in parallel with Colégio Christus)
-
-**Freelance developer** · From Mar 2021 (before Colégio Christus)
+**Freelance web developer** · Sandie · Mar 2021 – Mar 2023
 
 ## Education
 
