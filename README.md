@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,12,18&amp;height=200&amp;section=header&amp;text=Thiago%20de%20Oliveira&amp;fontSize=50&amp;fontColor=fff&amp;fontAlignY=35&amp;desc=Senior%20Software%20Engineer%20%7C%20Full-Stack%20%7C%20Applied%20AI&amp;descSize=18&amp;descAlignY=55&amp;animation=twinkling" alt="Thiago de Oliveira — Senior Software Engineer, full-stack, applied AI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3600&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=780&amp;height=50&amp;lines=Senior+Software+Engineer+at+S4E;Full-Stack+%C2%B7+TypeScript%2C+Java%2C+Go%2C+Python;Applied+AI+%C2%B7+LLM+agents+and+computer+vision;Open+to+remote+roles+%C2%B7+Fortaleza%2C+Brazil" alt="Senior Software Engineer at S4E. Full-stack: TypeScript, Java, Go, Python. Applied AI: LLM agents and computer vision. Open to remote roles. Fortaleza, Brazil." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3600&amp;pause=1400&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=780&amp;height=50&amp;lines=Senior+Software+Engineer+at+S4E+Tech;Full-Stack+%C2%B7+TypeScript%2C+Java%2C+Go%2C+Python;Applied+AI+%C2%B7+LLM+agents+and+computer+vision;Open+to+remote+roles+%C2%B7+Fortaleza%2C+Brazil" alt="Senior Software Engineer at S4E Tech. Full-stack: TypeScript, Java, Go, Python. Applied AI: LLM agents and computer vision. Open to remote roles. Fortaleza, Brazil." />
 
 <a href="https://skaduhs5232-github-io.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/thiago-de-oliveira-sampaio-0085a8239/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
@@ -14,7 +14,7 @@
 
 ## About
 
-Senior software engineer in Fortaleza, Brazil, with 5+ years of experience and advanced English. I lead a team of 5 engineers at S4E, and I am open to remote software engineering and full-stack roles worldwide.
+Senior software engineer in Fortaleza, Brazil, with 4+ years of experience (since 2022) and advanced English. I lead a team of 5 engineers at S4E Tech, and I am open to remote software engineering and full-stack roles worldwide.
 
 I build APIs and product interfaces with TypeScript, Java, Go, and Python, and I ship applied AI in production. My research covers computer vision and spatial models, including accepted work on NLP for education.
 
@@ -22,7 +22,7 @@ Portfolio: [skaduhs5232-github-io.vercel.app](https://skaduhs5232-github-io.verc
 
 ## Experience
 
-**Senior Software Engineer** · S4E · Jun 2026 – present
+**Senior Software Engineer** · S4E Tech · Jun 2026 – present
 
 Leading a team of 5 engineers.
 
@@ -30,9 +30,11 @@ Leading a team of 5 engineers.
 
 Built production educational AI chatbots inside the Exitus platform (12 modules), serving about 11,000 students at Christus and 3 other schools. A BERTimbau classifier acts as a gatekeeper and routes each student message to a specialist LLM agent. Agents use tools and MCP servers. The system includes conversation auditing and LLM cost reduction.
 
-**Software engineering internship** · Mar 2023 – Sep 2023
+**Full-Stack Developer (Dev I)** · Colégio Christus · Jan 2023 – Sep 2024
 
-**Freelance web developer** · Mar 2021 – Mar 2023
+**Software Development Intern** · Colégio Christus · Apr 2022 – Jan 2023 (hired as Full-Stack Developer I in Jan 2023)
+
+**Freelance web developer** · Sandie · Jan 2024 – Dec 2024 (in parallel with Colégio Christus)
 
 ## Education
 
