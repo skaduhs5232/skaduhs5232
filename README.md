@@ -14,7 +14,7 @@
 
 ## About
 
-Senior software engineer in Fortaleza, Brazil, with 4+ years of experience (since 2022) and advanced English. I lead a team of 5 engineers at S4E Tech, and I am open to remote software engineering and full-stack roles worldwide.
+Senior software engineer in Fortaleza, Brazil, with 4+ years of experience and advanced English. I lead a team of 5 engineers at S4E Tech, and I am open to remote software engineering and full-stack roles worldwide.
 
 I build APIs and product interfaces with TypeScript, Java, Go, and Python, and I ship applied AI in production. My research covers computer vision and spatial models, including accepted work on NLP for education.
 
@@ -30,11 +30,13 @@ Leading a team of 5 engineers.
 
 Built production educational AI chatbots inside the Exitus platform (12 modules), serving about 11,000 students at Christus and 3 other schools. A BERTimbau classifier acts as a gatekeeper and routes each student message to a specialist LLM agent. Agents use tools and MCP servers. The system includes conversation auditing and LLM cost reduction.
 
-**Full-Stack Developer (Dev I)** · Colégio Christus · Jan 2023 – Sep 2024
+**Full-Stack Developer (Dev I)** · Colégio Christus · Oct 2023 – Sep 2024
 
-**Software Development Intern** · Colégio Christus · Apr 2022 – Jan 2023 (hired as Full-Stack Developer I in Jan 2023)
+**Software Development Intern** · Colégio Christus · Apr 2022 – Sep 2023 (hired as Full-Stack Developer I in Oct 2023)
 
 **Freelance web developer** · Sandie · Jan 2024 – Dec 2024 (in parallel with Colégio Christus)
+
+**Freelance developer** · From Mar 2021 (before Colégio Christus)
 
 ## Education
 
